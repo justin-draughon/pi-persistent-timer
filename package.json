@@ -1,0 +1,10 @@
+{
+  "name": "pi-persistent-timer",
+  "version": "1.0.0",
+  "description": "Keep Pi working on a task for a duration or until stopped.",
+  "keywords": ["pi-package", "pi-extension"],
+  "type": "module",
+  "license": "MIT",
+  "files": ["pi-persistent-timer.js"],
+  "pi": { "extensions": ["./pi-persistent-timer.js"] }
+}
