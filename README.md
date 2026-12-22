@@ -4,7 +4,7 @@ Use the selected Pi model and tools to keep working in the current project. Test
 
 ## Install
 
-On a machine where Git has access to this private repository, run
+Run this command in your terminal to install the plugin from the public GitHub repository.
 
 ```sh
 pi install git:github.com/justin-draughon/pi-persistent-timer
